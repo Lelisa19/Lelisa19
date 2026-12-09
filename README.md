@@ -27,47 +27,29 @@
 
 ## ◈ ABOUT ME
 
-<table>
-<tr>
-<td width="36%" align="center" valign="middle">
-
-### 👨‍💻 WHO I AM
-
-**LELISA TEMESGEN**
-
-Junior Full-Stack Developer
-
-Software Engineering Student
-
-🇪🇹 Ethiopia
-
-</td>
-
-<td width="28%" align="center" valign="middle">
-
-<img src="./portfolio-preview.jpg" width="190" alt="Lelisa Temesgen"/>
-
-</td>
-
-<td width="36%" align="center" valign="middle">
-
-### 🚀 MY INTERESTS
-
-Building modern web applications.
-
-Solving real-world problems.
-
-Learning new technologies.
-
-Creating useful software.
-
-</td>
-</tr>
-</table>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+coffee+into+code+%E2%98%95" alt="Animated developer messages"/>
+### 👋 Hey there! I'm Lelisa Temesgen
+
+I'm a **Software Engineering student at Dire Dawa University, Ethiopia**, and a Junior Full-Stack Developer.
+
+I'm passionate about building modern web applications, solving real-world problems, and continuously improving my development skills.
+
+**🎓 Software Engineering Student**
+
+**💻 Junior Full-Stack Developer**
+
+**🌍 Ethiopia**
+
+**🚀 Building practical software solutions**
+
+<br/>
+
+<img src="./portfolio-preview.jpg" width="220" alt="Lelisa Temesgen"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code" alt="Animated developer messages"/>
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Animated coding sticker"/>
 
