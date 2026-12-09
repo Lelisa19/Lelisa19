@@ -19,7 +19,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Lelisa19&style=flat-square&color=8B5CF6&label=PROFILE+VISITORS"/>
 
 </div>
 
