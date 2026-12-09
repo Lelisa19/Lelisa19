@@ -60,7 +60,6 @@ Creating useful software.
 
 \</div>
 
-
 ## ◈ WHAT I DO
 
 <table>
