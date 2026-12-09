@@ -4,22 +4,14 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=LELISA%20TEMESGEN&fontSize=48&color=0:09001A,50:301060,100:00D9FF&stroke=00D9FF&strokeWidth=2&fontColor=FFFFFF&animation=twinkling&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPMENT&descSize=15&descAlignY=70"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I%27m+Lelisa+%F0%9F%91%8B;Software+Engineering+Student+%F0%9F%8E%93;Junior+Full-Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Real+Applications+%F0%9F%9A%80;Code.+Learn.+Build.+Repeat.+%E2%9C%A8" alt="Animated introduction"/>
-
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I%27m+Lelisa+%F0%9F%91%8B;Software+Engineering+Student+%F0%9F%8E%93;Junior+Full-Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Real+Applications+%F0%9F%9A%80" alt="Animated introduction"/>
 
 <a href="https://portfolio-psi-nine-mr70i9g4g1.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 <a href="https://github.com/Lelisa19">
 <img src="https://img.shields.io/badge/GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Lelisa19&style=flat-square&color=8B5CF6&label=PROFILE+VISITORS"/>
 
 </div>
 
@@ -29,31 +21,35 @@
 
 <table>
 <tr>
-<td width="35%" align="center" valign="middle">
+<td width="36%" align="center" valign="middle">
 
-<img src="./portfolio-preview.jpg" width="190" height="190" alt="Lelisa Temesgen" style="border-radius:50%; border:5px solid #00D9FF; padding:5px;"/>
+### 👨‍💻 WHO I AM
 
-<br/><br/>
+**LELISA TEMESGEN**
 
-<strong>LELISA TEMESGEN</strong>
+Junior Full-Stack Developer
 
-<sub>Junior Full-Stack Developer</sub>
+Software Engineering Student
+
+🇪🇹 Ethiopia
 
 </td>
-<td width="65%" valign="middle">
+<td width="28%" align="center" valign="middle">
 
-### Hey there! 👋
+<img src="./profile-circle.gif" width="190" height="190" alt="Lelisa animated circular portrait"/>
 
-I'm **Lelisa Temesgen**, a Software Engineering student at **Dire Dawa University, Ethiopia**.
+</td>
+<td width="36%" align="center" valign="middle">
 
-I'm passionate about developing modern web applications, learning new technologies, and turning ideas into practical software solutions.
+### 🚀 MY INTERESTS
 
-- 🎓 Software Engineering Student
-- 💻 Junior Full-Stack Developer
-- 🌍 Based in Ethiopia
-- 🚀 Interested in real-world software development
-- 🧠 Always learning and improving
-- 🤝 Open to collaboration and new opportunities
+Building modern web applications.
+
+Solving real-world problems.
+
+Learning new technologies.
+
+Creating useful software.
 
 </td>
 </tr>
@@ -61,9 +57,7 @@ I'm passionate about developing modern web applications, learning new technologi
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+coffee+into+code+%E2%98%95" alt="Animated developer messages"/>
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Animated coding sticker"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code" alt="Animated developer messages"/>
 
 </div>
 
@@ -138,7 +132,7 @@ Working with relational and NoSQL databases, including MySQL and MongoDB.
 <h3 align="center">🏢 ORGANIZATION MEMBER MANAGEMENT SYSTEM</h3>
 
 <div align="center">
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="110" alt="Animated coding sticker"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="110" alt="Coding animation"/>
 </div>
 
 A multi-tenant SaaS platform designed to help organizations manage their members, events, payments, communication, and digital identity.
@@ -156,7 +150,7 @@ A multi-tenant SaaS platform designed to help organizations manage their members
 <h3 align="center">🔐 SECURE NOTE & TASK MANAGEMENT</h3>
 
 <div align="center">
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="110" alt="Animated technology sticker"/>
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="110" alt="Technology animation"/>
 </div>
 
 A SaaS application for organizing personal notes and tasks with authentication and secure data handling.
@@ -175,7 +169,7 @@ A SaaS application for organizing personal notes and tasks with authentication a
 <div align="center">
 
 <a href="https://portfolio-psi-nine-mr70i9g4g1.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white"/>
 </a>
 
 </div>
@@ -189,8 +183,6 @@ A SaaS application for organizing personal notes and tasks with authentication a
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Lelisa19&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09001A&title_color=00E5FF&icon_color=A78BFA&text_color=FFFFFF"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelisa19&layout=compact&theme=tokyonight&hide_border=true&bg_color=09001A&title_color=00E5FF&text_color=FFFFFF"/>
-
-<br/>
 
 <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lelisa19&theme=tokyonight&hide_border=true&background=09001A&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF"/>
 
@@ -217,12 +209,12 @@ A SaaS application for organizing personal notes and tasks with authentication a
 </a>
 
 <a href="https://portfolio-psi-nine-mr70i9g4g1.vercel.app/">
-<img src="https://img.shields.io/badge/MY%20PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+learning.+Keep+building.+Keep+growing."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+learning.+Keep+building.+Keep+growing" alt="Thank you message"/>
 
 <br/><br/>
 
