@@ -36,7 +36,6 @@ I'm a **Software Engineering student at Dire Dawa University, Ethiopia**, and a 
 
 I'm passionate about building modern web applications, solving real-world problems, and continuously improving my development skills.
 
-**🎓 Software Engineering Student**
 
 **💻 Junior Full-Stack Developer**
 
