@@ -49,7 +49,7 @@ I'm passionate about building modern web applications, solving real-world proble
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code" alt="Animated developer messages"/>
+
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="Animated coding sticker"/>
 
