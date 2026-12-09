@@ -16,12 +16,9 @@
 </div>
 
 ---
-
 ## ◈ ABOUT ME
 
-<table>
-<tr>
-<td width="36%" align="center" valign="middle">
+\<table> \<tr> \<td width="36%" align="center" valign="middle">
 
 ### 👨‍💻 WHO I AM
 
@@ -33,13 +30,15 @@ Software Engineering Student
 
 🇪🇹 Ethiopia
 
-</td>
-<td width="28%" align="center" valign="middle">
+\</td>
 
-<img src="./profile-circle.gif" width="190" height="190" alt="Lelisa animated circular portrait"/>
+\<td width="28%" align="center" valign="middle">
 
-</td>
-<td width="36%" align="center" valign="middle">
+\<img src="./portfolio-preview\.jpg" width="190" alt="Lelisa Temesgen"/>
+
+\</td>
+
+\<td width="36%" align="center" valign="middle">
 
 ### 🚀 MY INTERESTS
 
@@ -51,17 +50,16 @@ Learning new technologies.
 
 Creating useful software.
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code" alt="Animated developer messages"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=2500\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=I+love+building+things+that+solve+problems;Learning+today%2C+building+for+tomorrow;Turning+ideas+into+code)" alt="Animated developer messages"/>
 
-</div>
+\</div>
 
----
 
 ## ◈ WHAT I DO
 
